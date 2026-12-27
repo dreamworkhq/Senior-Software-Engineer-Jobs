@@ -43,7 +43,7 @@
   ],
   "usOnly": true,
   "titleInclude": "software|developer|\\bswe\\b|front[- ]?end|back[- ]?end|full[- ]?stack|mobile engineer|\\bios\\b|android|devops|site reliability|\\bsre\\b|data engineer|machine learning|ml engineer|ai engineer|security engineer|cloud engineer|firmware engineer|embedded software|platform engineer|infrastructure engineer|test automation engineer|software test|quality assurance engineer|qa engineer|database engineer|software architect|web develop",
-  "titleExclude": "manager|director|\\bvp\\b|head of|intern(ship)?|co-?op|student|new grad|graduate|junior|entry[- ]level|sales|solutions? consultant",
+  "titleExclude": "manager|director|\\bvp\\b|head of|\\bintern(?:s|ships?)?\\b|co-?op|student|new grad|graduate|junior|entry[- ]level|\\b(?:pre)?sales\\b|solutions? consultant",
   "maxRows": 600,
   "minRows": 200,
   "maxPagesPerSource": 45,
